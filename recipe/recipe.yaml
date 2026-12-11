@@ -21,6 +21,7 @@ build:
 requirements:
   host:
     - python ${{ python_min }}.*
+    - pip
     - hatchling >=1.27
   run:
     - python >=${{ python_min }},<4.0
