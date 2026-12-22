@@ -3,7 +3,7 @@ schema_version: 1
 
 context:
   name: django-oidc-provider
-  version: "1.0.1"
+  version: "1.1.0"
 
 package:
   name: ${{ name|lower }}
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/django_oidc_provider-${{ version }}.tar.gz
-  sha256: 0385fb31bd2ecf82199fc433bf5dc2d42e44dd7393ca72c9b733a18995c22bc3
+  sha256: 8f559925fde94edf8f70ff9298532c87997ef6c42b224a1aa4ba67ef1dc09ed1
 
 build:
   number: 0
